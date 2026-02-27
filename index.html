@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abacus Game</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<h1>Abacus</h1>
+<p class="subtitle">Match the target number with the beads</p>
+
+<div class="target-box">
+  <div class="target-label">Target Number</div>
+  <div class="target-number" id="targetDisplay">—</div>
+</div>
+
+<div class="abacus-wrapper">
+  <div class="abacus-frame">
+    <div class="rods-container" id="rodsContainer"></div>
+  </div>
+</div>
+
+<div class="bottom-panel">
+  <div class="current-display">
+    <div class="current-label">Your Value</div>
+    <div class="current-value" id="currentDisplay">0</div>
+  </div>
+  <div class="status-box idle" id="statusBox">Keep adjusting the beads.</div>
+  <button class="btn-new" id="newBtn">New Question</button>
+</div>
+<script src="index.js"></script>
+
+</body>
+</html>
